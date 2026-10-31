@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "875470702886",
+    "project_id": "sinifmate",
+    "storage_bucket": "sinifmate.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:875470702886:android:e2a217c8f29a6ca7c259e7",
+        "android_client_info": {
+          "package_name": "com.example.sinifmate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "875470702886-udk2kmbguehho601739e176nadtc3q2s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDs5Q_sIRSornmHN6UFEkdKSaf83BTTnnk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "875470702886-udk2kmbguehho601739e176nadtc3q2s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

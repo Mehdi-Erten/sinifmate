@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__visualize__read_me",
+      "mcp__visualize__show_widget",
+      "Bash(flutter analyze *)",
+      "Bash(flutter pub *)",
+      "Bash(flutter devices *)",
+      "Bash(not exist *)",
+      "mcp__Claude_Preview__preview_start",
+      "WebSearch",
+      "PowerShell(dart analyze lib --fatal-infos 2>$null)",
+      "Bash(git config *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
