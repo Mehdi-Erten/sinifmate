@@ -12,7 +12,10 @@
       "PowerShell(dart analyze lib --fatal-infos 2>$null)",
       "Bash(git config *)",
       "Bash(git add *)",
-      "Bash(git commit *)"
+      "Bash(git commit *)",
+      "Bash(git remote *)",
+      "Bash(git ls-remote *)",
+      "Bash(git push *)"
     ]
   }
 }
